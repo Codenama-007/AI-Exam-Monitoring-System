@@ -1,0 +1,8 @@
+opencv-python 
+numpy 
+deep-sort-realtime
+mediapipe 
+ultralytics
+mediapipe == 0.10.14
+streamlit
+streamlit-autorefresh
